@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find and Replace</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <label class="field">
+        <span>查找文本</span>
+        <textarea id="findText" rows="3" placeholder="输入要查找的内容"></textarea>
+      </label>
+
+      <label class="field">
+        <span>替换为</span>
+        <textarea id="replaceText" rows="3" placeholder="输入替换后的内容"></textarea>
+      </label>
+
+      <label class="check">
+        <input id="matchCase" type="checkbox">
+        <span>区分大小写</span>
+      </label>
+
+      <div class="actions">
+        <button id="findButton" type="button" class="secondary">查找</button>
+        <button id="replaceButton" type="button">全部替换</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
